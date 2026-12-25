@@ -6,6 +6,10 @@ LED 전광판 제어 소프트웨어의 UI, 제품 규격서, 현장 기술 지�
 
 [中韩术语表](references/glossary.md) · [技能入口](SKILL.md) · [NovaStar PDF 导出偏好](references/novastar.md)
 
+## 韩文技术写作与审校
+
+[润色规范](references/korean-style.md) 区分规格书、UI、状态表和现场报告。初译后先独立审读韩文，再回查技术条件、公司名称和已确认术语。可选的 [规格书检查规则](references/spec-review.json) 与 pdf-layout-translation 的 review.py audit 兼容。单独使用本技能时直接按规范审校，无需安装 PDF 工具。
+
 ## 使用示例
 
 将下面的请求发给能够读取项目文件的 Agent。
